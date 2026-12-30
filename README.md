@@ -6,6 +6,12 @@ By RetchERezzed
 
 **[Download the latest version](https://github.com/RetchERez/DrJekyllMrHyde_Definitive_JP/releases/latest)**
 
+<p align="center">
+<img src="images/screenshot-1.png" alt="Dr. Jekyll and Mr. Hyde: Definitive JP Edition, picture 1" width="32%">
+<img src="images/screenshot-2.png" alt="Dr. Jekyll and Mr. Hyde: Definitive JP Edition, picture 2" width="32%">
+<img src="images/screenshot-3.png" alt="Dr. Jekyll and Mr. Hyde: Definitive JP Edition, picture 3" width="32%">
+</p>
+
 ## Short Summary
 
 Definitive JP Edition brings the Definitive fairness changes to the original Japanese release, Jekyll Hakase no Houma ga Toki
